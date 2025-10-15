@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Overview – Prompt-based MH Support Chatbot</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">MH Support Chatbot</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="project.html" class="active">Project</a>
+        <a href="demo.html">Demo</a>
+        <a href="ethics.html">Ethics</a>
+        <select id="variant-select" aria-label="Theme variant">
+          <option value="variant-blue">Blue</option>
+          <option value="variant-purple">Purple</option>
+          <option value="variant-teal">Teal</option>
+          <option value="variant-rose">Rose</option>
+        </select>
+        <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container prose">
+    <h1>Project Overview</h1>
+    <div class="callout">
+      This portfolio showcases a prompt-engineered, safety-first mental health support chatbot. It focuses on empathetic listening, resource signposting, and strict boundaries against diagnosis or medical advice.
+    </div>
+
+    <section class="feature-grid">
+      <article class="feature">
+        <div class="feature-icon">🎯</div>
+        <h3>Objectives</h3>
+        <ul>
+          <li>Supportive, non-clinical reflections with structured prompts.</li>
+          <li>Safe escalation to human help for high‑risk cues.</li>
+          <li>Transparent guardrails and prompt strategy.</li>
+        </ul>
+      </article>
+
+      <article class="feature">
+        <div class="feature-icon">⚙️</div>
+        <h3>Prompt-first Design</h3>
+        <ol>
+          <li><strong>System Prompt</strong> sets tone and boundaries.</li>
+          <li><strong>Heuristics</strong> detect risk to switch to crisis flow.</li>
+          <li><strong>Templates</strong> structure responses: acknowledge → reflect → ask → signpost.</li>
+        </ol>
+      </article>
+
+      <article class="feature">
+        <div class="feature-icon">🧪</div>
+        <h3>Evaluation</h3>
+        <ul>
+          <li>Red-teaming for boundary violations.</li>
+          <li>Empathy and clarity rubric checks.</li>
+          <li>Safe refusal and redirect accuracy.</li>
+        </ul>
+      </article>
+
+      <article class="feature">
+        <div class="feature-icon">🧰</div>
+        <h3>Tech Stack</h3>
+        <p>Static HTML/CSS/JS. The demo runs entirely in your browser; no data leaves the device.</p>
+        <p><a class="button" href="demo.html">Open the Demo</a></p>
+      </article>
+    </section>
+
+    <section class="timeline">
+      <h2>Project Timeline</h2>
+      <ol class="timeline-list">
+        <li>
+          <div class="time">Week 1</div>
+          <div class="tl-card">
+            <h4>Idea & Research</h4>
+            <p class="muted">Defined scope, safety constraints, and reviewed MH chatbot best practices.</p>
+          </div>
+        </li>
+        <li>
+          <div class="time">Week 2</div>
+          <div class="tl-card">
+            <h4>Prompt Design</h4>
+            <p class="muted">Wrote system prompts, boundaries, and conversation templates.</p>
+          </div>
+        </li>
+        <li>
+          <div class="time">Week 3</div>
+          <div class="tl-card">
+            <h4>Prototype Demo</h4>
+            <p class="muted">Implemented front-end simulation with crisis heuristics.</p>
+          </div>
+        </li>
+        <li>
+          <div class="time">Week 4</div>
+          <div class="tl-card">
+            <h4>Ethics & Polish</h4>
+            <p class="muted">Added ethics page, improved UX, and prepared for deploy.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© <span id="year"></span> Prompt-based MH Support Chatbot • Portfolio</span>
+      <div class="contact-links small">
+        <a href="mailto:dhivashya2005@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></a>
+        <a href="https://www.linkedin.com/in/dhivashya-m-r-5348122b0?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8h4V24h-4V8zM8.5 8h3.8v2.2h.1c.5-.9 1.7-2.2 3.6-2.2 3.8 0 4.5 2.5 4.5 5.7V24h-4v-6.7c0-1.6 0-3.6-2.2-3.6-2.2 0-2.6 1.7-2.6 3.5V24h-4V8z"/></svg></a>
+        <a href="https://github.com/Dhivashya" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.73.5.9 5.33.9 11.6c0 4.87 3.16 9 7.55 10.46.55.1.75-.24.75-.53v-1.86c-3.07.67-3.72-1.32-3.72-1.32-.5-1.28-1.22-1.62-1.22-1.62-.99-.67.07-.66.07-.66 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.2 3.2.92.1-.72.38-1.2.69-1.48-2.45-.28-5.03-1.23-5.03-5.49 0-1.21.43-2.2 1.14-2.98-.11-.28-.5-1.42.11-2.96 0 0 .94-.3 3.07 1.14a10.6 10.6 0 015.6 0c2.13-1.44 3.06-1.14 3.06-1.14.62 1.54.23 2.68.12 2.96.71.78 1.13 1.77 1.13 2.98 0 4.27-2.59 5.2-5.05 5.48.39.34.74 1 .74 2.02v2.99c0 .29.2.64.76.53A10.98 10.98 0 0023.1 11.6C23.1 5.33 18.27.5 12 .5z"/></svg></a>
+      </div>
+      <a href="README.md">Docs</a>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+
+</html>
+
+
